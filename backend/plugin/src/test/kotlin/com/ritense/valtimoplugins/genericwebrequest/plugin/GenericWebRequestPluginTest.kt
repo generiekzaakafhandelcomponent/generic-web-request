@@ -16,7 +16,6 @@
 
 package com.ritense.valtimoplugins.genericwebrequest.plugin
 
-import com.fasterxml.jackson.databind.ObjectMapper
 import com.ritense.valtimoplugins.genericwebrequest.client.GenericWebRequestClient
 import com.ritense.valtimoplugins.genericwebrequest.domain.GenericWebRequestException
 import com.ritense.valtimoplugins.genericwebrequest.domain.GenericWebRequestResponseException
@@ -41,6 +40,7 @@ import org.operaton.bpm.engine.delegate.DelegateExecution
 import org.operaton.bpm.engine.delegate.VariableScope
 import org.springframework.http.HttpHeaders
 import org.springframework.web.client.RestClient
+import tools.jackson.databind.ObjectMapper
 import java.net.URI
 import javax.net.ssl.SSLContext
 import kotlin.test.assertEquals
