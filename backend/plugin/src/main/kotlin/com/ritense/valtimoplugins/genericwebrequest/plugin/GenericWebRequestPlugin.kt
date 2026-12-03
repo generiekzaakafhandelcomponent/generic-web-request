@@ -16,7 +16,6 @@
 
 package com.ritense.valtimoplugins.genericwebrequest.plugin
 
-import com.fasterxml.jackson.databind.ObjectMapper
 import com.ritense.plugin.annotation.Plugin
 import com.ritense.plugin.annotation.PluginAction
 import com.ritense.plugin.annotation.PluginActionProperty
@@ -31,6 +30,7 @@ import com.ritense.valtimoplugins.genericwebrequest.value.PropertyValueResolver
 import com.ritense.valtimoplugins.httpclientauthentication.HttpClientAuthenticator
 import org.operaton.bpm.engine.delegate.DelegateExecution
 import org.springframework.web.util.UriComponentsBuilder
+import tools.jackson.databind.ObjectMapper
 import java.net.URI
 
 /**

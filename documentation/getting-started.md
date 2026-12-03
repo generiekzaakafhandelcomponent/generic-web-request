@@ -6,7 +6,7 @@ application, see the [plugin documentation](plugin.md).
 ## Prerequisites
 
 - Java 21
-- Node 20 (`nvm use 20`, see `frontend/.nvmrc`)
+- Node 22 (`nvm use 22`, see `frontend/.nvmrc`)
 - [Docker (Desktop)](https://www.docker.com/products/docker-desktop/), for the integration tests and the example
   application
 
