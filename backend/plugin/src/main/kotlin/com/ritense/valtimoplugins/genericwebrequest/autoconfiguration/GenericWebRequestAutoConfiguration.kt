@@ -16,7 +16,6 @@
 
 package com.ritense.valtimoplugins.genericwebrequest.autoconfiguration
 
-import com.fasterxml.jackson.databind.ObjectMapper
 import com.ritense.plugin.service.PluginService
 import com.ritense.valtimoplugins.genericwebrequest.client.GenericWebRequestClient
 import com.ritense.valtimoplugins.genericwebrequest.plugin.GenericWebRequestPluginFactory
@@ -28,6 +27,7 @@ import org.springframework.boot.autoconfigure.AutoConfiguration
 import org.springframework.boot.autoconfigure.condition.ConditionalOnMissingBean
 import org.springframework.context.annotation.Bean
 import org.springframework.web.client.RestClient
+import tools.jackson.databind.ObjectMapper
 
 @AutoConfiguration
 class GenericWebRequestAutoConfiguration {

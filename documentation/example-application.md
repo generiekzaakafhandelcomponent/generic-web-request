@@ -10,7 +10,7 @@ All commands below should be run from the **project root** directory, unless sta
 ### Prerequisites
 
 - Java 21
-- Node 20
+- Node 22
 - [Docker (Desktop)](https://www.docker.com/products/docker-desktop/)
 
 ### Start docker

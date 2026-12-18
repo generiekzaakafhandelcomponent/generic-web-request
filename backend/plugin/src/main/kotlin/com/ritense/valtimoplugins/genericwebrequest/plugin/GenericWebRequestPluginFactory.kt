@@ -16,11 +16,11 @@
 
 package com.ritense.valtimoplugins.genericwebrequest.plugin
 
-import com.fasterxml.jackson.databind.ObjectMapper
 import com.ritense.plugin.PluginFactory
 import com.ritense.plugin.service.PluginService
 import com.ritense.valtimoplugins.genericwebrequest.client.GenericWebRequestClient
 import com.ritense.valtimoplugins.genericwebrequest.value.PropertyValueResolver
+import tools.jackson.databind.ObjectMapper
 
 class GenericWebRequestPluginFactory(
     pluginService: PluginService,
